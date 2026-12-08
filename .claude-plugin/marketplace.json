@@ -7,8 +7,8 @@
     {
       "name": "7robots",
       "source": "./plugins/7robots",
-      "description": "The 7robots MCP fleet through one sign-in: lunar features, solar system data, D&D characters, Micro.blog books and blog posts, Kagi News, HUIT search and image generation.",
-      "version": "1.0.2"
+      "description": "The 7robots MCP fleet through one sign-in: lunar features, solar system data, D&D characters, Micro.blog books and blog posts, Kagi News and image generation.",
+      "version": "1.0.3"
     }
   ]
 }
